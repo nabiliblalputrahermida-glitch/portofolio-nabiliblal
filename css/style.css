@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #000000;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.judulKecil {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: #9a9a9a;
+}
+
+.menuAtas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 9%;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.logo {
+    font-size: 14px;
+    color: #9a9a9a;
+}
+
+.linkMenu {
+    display: flex;
+    gap: 32px;
+}
+
+.linkMenu a {
+    font-size: 12px;
+    transition: color 0.2s;
+}
+
+.linkMenu a:hover,
+.linkMenu a.aktif {
+    color: #ff3b1f;
+}
+
+.beranda {
+    min-height: 100vh;
+    padding: 110px 9% 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.perkenalan {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    margin: auto 0;
+}
+
+.foto {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50px;
+    background-color: #141414;
+}
+
+.teks .judulKecil {
+    font-size: 13px;
+}
+
+.teks h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.profesi {
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1.5;
+    max-width: 380px;
+}
+
+.deskripsi {
+    font-size: 16px;
+    max-width: 400px;
+    margin-top: 14px;
+}
+
+.bagianBawah {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+.sosmed {
+    display: flex;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.sosmed img {
+    width: 26px;
+    height: 26px;
+    display: block;
+}
+
+.sosmed a:hover {
+    opacity: 0.6;
+}
+
+.skill {
+    display: flex;
+    gap: 22px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.skillItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skillItem img {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 4px;
+}
+
+.skillItem span {
+    font-size: 11px;
+    color: #9a9a9a;
+}
+
+.halaman {
+    min-height: 100vh;
+    padding: 120px 9% 60px;
+    border-top: 1px solid #2a2a2a;
+}
+
+.halaman h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 36px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.about p {
+    font-size: 14px;
+    color: #d0d0d0;
+    max-width: 460px;
+}
+
+.dataItem {
+    padding: 14px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.dataItem:first-child {
+    padding-top: 0;
+}
+
+.dataItem span {
+    font-size: 12px;
+    color: #9a9a9a;
+}
+
+.dataItem p {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+.certif {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.certifItem {
+    width: 210px;
+    padding: 14px;
+    background-color: #141414;
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    text-align: center;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.certifItem:hover {
+    transform: translateY(-6px);
+    border-color: #ff3b1f;
+}
+
+.certifItem img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.certifItem p {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.porto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.gambarPorto {
+    aspect-ratio: 2 / 1;
+    background-color: #141414;
+    border-radius: 22px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.gambarPorto a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.gambarPorto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.portoItem h3 {
+    font-size: 16px;
+}
+
+.portoItem p {
+    font-size: 13px;
+    color: #9a9a9a;
+    margin-bottom: 8px;
+}
+
+.linkPorto {
+    font-size: 13px;
+    color: #ff3b1f;
+}
+
+.linkPorto:hover {
+    text-decoration: underline;
+}
+
+.kontak {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.infoKontak {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.infoKontak p {
+    font-size: 14px;
+    color: #d0d0d0;
+}
+
+.infoKontak a {
+    font-size: 14px;
+}
+
+.infoKontak a:hover {
+    color: #ff3b1f;
+}
+
+.formKontak {
+    display: flex;
+    flex-direction: column;
+    max-width: 420px;
+}
+
+.formKontak label {
+    font-size: 12px;
+    color: #9a9a9a;
+    margin: 14px 0 6px;
+}
+
+.formKontak label:first-child {
+    margin-top: 0;
+}
+
+.formKontak input,
+.formKontak textarea {
+    font-family: inherit;
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #141414;
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    padding: 12px 16px;
+    outline: none;
+}
+
+.formKontak input:focus,
+.formKontak textarea:focus {
+    border-color: #ff3b1f;
+}
+
+.formKontak button {
+    margin-top: 20px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #ff3b1f;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.formKontak button:hover {
+    background-color: #e02e13;
+}
+
+.footer {
+    padding: 24px 9%;
+    border-top: 1px solid #2a2a2a;
+    font-size: 12px;
+    color: #9a9a9a;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .menuAtas {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 16px 6%;
+    }
+
+    .linkMenu {
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .beranda,
+    .halaman {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .beranda {
+        padding-top: 130px;
+    }
+
+    .perkenalan {
+        gap: 20px;
+    }
+
+    .foto {
+        width: 150px;
+        height: 150px;
+        border-radius: 30px;
+    }
+
+    .teks .judulKecil {
+        font-size: 10px;
+    }
+
+    .teks h1 {
+        font-size: 22px;
+    }
+
+    .profesi {
+        font-size: 18px;
+        max-width: none;
+    }
+
+    .deskripsi {
+        font-size: 12px;
+        max-width: none;
+    }
+
+    .bagianBawah {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 40px;
+    }
+
+    .about,
+    .kontak,
+    .porto {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .perkenalan {
+        gap: 14px;
+    }
+
+    .foto {
+        width: 110px;
+        height: 110px;
+        border-radius: 24px;
+    }
+
+    .teks h1 {
+        font-size: 18px;
+    }
+
+    .profesi {
+        font-size: 15px;
+    }
+
+    .deskripsi {
+        font-size: 11px;
+        margin-top: 8px;
+    }
+}
